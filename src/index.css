@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f8f9fa;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px 10px;
+}
+
+.shop-container {
+  width: 100%;
+  max-width: 550px;
+  margin: 40px auto;
+  padding: 0 15px;
+  text-align: center;
+}
+
+.shop-title {
+  color: #2c3e50;
+  font-size: 28px;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.view-card {
+  padding: 25px 20px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+  background-color: #ffffff;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.view-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.view-card h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #34495e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.cake-card {
+  border: 2px solid #2ecc71;
+}
+.cake-count {
+  color: #2ecc71;
+  font-weight: 700;
+}
+
+.icecream-card {
+  border: 2px solid #e74c3c;
+}
+.icecream-count {
+  color: #e74c3c;
+  font-weight: 700;
+}
+
+.btn-order {
+  padding: 11px 22px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  margin-right: 8px;
+  margin-bottom: 10px;
+  transition: all 0.2s ease;
+}
+
+.btn-cake {
+  background-color: #2ecc71;
+}
+.btn-cake:hover:not(:disabled) {
+  background-color: #27ae60;
+}
+
+.btn-icecream {
+  background-color: #e74c3c;
+}
+.btn-icecream:hover:not(:disabled) {
+  background-color: #c0392b;
+}
+
+.input-stock {
+  width: 65px;
+  padding: 10px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-right: 8px;
+  margin-bottom: 10px;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.input-stock:focus {
+  border-color: #34495e;
+}
+
+.btn-restock {
+  padding: 11px 22px;
+  background-color: #34495e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: background-color 0.2s ease;
+}
+.btn-restock:hover {
+  background-color: #2c3e50;
+}
+
+.btn-order:disabled {
+  background-color: #cbd5e1 !important;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+@media (max-width: 767px) {
+  .shop-title {
+    font-size: 24px;
+  }
+
+  .view-card h2 {
+    font-size: 18px;
+  }
+
+  .btn-order,
+  .input-stock,
+  .btn-restock {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .input-stock {
+    margin-top: 5px;
+  }
+}
