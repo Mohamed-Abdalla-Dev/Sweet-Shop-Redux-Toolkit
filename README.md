@@ -45,6 +45,6 @@ REDUX-TOOLKIT
 
 ## 🚀 Live Demo & Preview
 
-🔗 https://legendary-yeot-4cf099.netlify.app
+🔗 https://comfy-crumble-2be84a.netlify.app
 
 
