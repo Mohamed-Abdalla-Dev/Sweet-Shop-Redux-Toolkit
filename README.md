@@ -45,6 +45,6 @@ REDUX-TOOLKIT
 
 ## 🚀 Live Demo & Preview
 
-🔗 https://sweet-shop-redux-toolkit.vercel.app
+🔗 https://legendary-yeot-4cf099.netlify.app
 
 
